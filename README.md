@@ -12,6 +12,7 @@
 * **Layer 3 (`parking-client`):** `ParkingClientService` + `ConsoleClientApp` (zero MySQL dependency).
 
 ## Build & Run Instructions
+Before running the server or server integration tests, configure the `DB_PASSWORD` environment variable with your local MySQL password. If the server run configuration is missing, create an Application configuration for `il.ac.braude.parking.server.SmartCampusServer` using the `parking-server` module.
 1. Execute `ex5/sql/schema.sql` on MySQL 8.0+ (port `3306`) to initialize `smart_campus_parking.parking_spots`.
 2. Open `ex5/pom.xml` in IntelliJ IDEA Ultimate (BellSoft Liberica Full JDK 25) and reload Maven modules.
 3. Run JUnit 5 suites: `OcsfPlusFrameworkTest`, `ParkingServerIntegrationTest` (`5/5`), and `ParkingClientServiceTest`.
